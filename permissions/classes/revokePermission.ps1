@@ -145,7 +145,7 @@ try {
         }
     }
 
-    if ($null -ne $correlatedAnsAccount) {
+    if ($null -ne $correlatedAccount) {
         $lifecycleProcess = 'RevokePermission'
     }
     else {
